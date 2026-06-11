@@ -1,7 +1,8 @@
 from rdkit import Chem
 from rdkit.Chem import AllChem
 import subprocess
-
+import os
+from rdkit.Chem import Descriptors
 
 N_T = 1500
 smile = "CC1=C(C(C(=C(N1)C)C(=O)OC)C2=CC=CC=C2[N+](=O)[O-])C(=O)OC"

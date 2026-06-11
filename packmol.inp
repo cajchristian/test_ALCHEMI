@@ -1,0 +1,10 @@
+
+add_amber_ter
+tolerance 2.0
+output NIF_box.pdb
+filetype pdb
+pbc 131.27893164690246 131.27893164690246 131.27893164690246
+structure NIF_single.pdb
+    number 1500
+end structure
+        

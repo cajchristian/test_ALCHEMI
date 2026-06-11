@@ -2,7 +2,7 @@
 authors = ["Christian Jorgensen <cajorgensen@wisc.edu>"]
 channels = ["conda-forge"]
 name = "test_ALCHEMI"
-platforms = ["osx-arm64"]
+platforms = ["linux-64", "osx-arm64"]
 version = "0.1.0"
 
 [tasks]
@@ -11,3 +11,20 @@ version = "0.1.0"
 python = "=3.12"
 packmol = ">=21.2.1,<22"
 rdkit = ">=2026.3.3,<2027"
+ase = ">=3.28.0,<4"
+pytorch = ">=2.11.0,<3"
+jupyter = ">=1.1.1,<2"
+ipykernel = ">=7.3.0,<8"
+
+[feature.gpu.target.linux-64.dependencies]
+cuda-version = "12.8.*"
+
+[feature.gpu.target.linux-64.pypi-dependencies]
+nvalchemi-toolkit = ">=0.1.0, <0.2"
+nvalchemi-toolkit-ops = ">=0.3.1, <0.4"
+
+[feature.cpu.dependencies]
+
+[environments]
+default = ["cpu"]
+gpu = ["gpu"]
