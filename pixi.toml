@@ -1,0 +1,13 @@
+[workspace]
+authors = ["Christian Jorgensen <cajorgensen@wisc.edu>"]
+channels = ["conda-forge"]
+name = "test_ALCHEMI"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "=3.12"
+packmol = ">=21.2.1,<22"
+rdkit = ">=2026.3.3,<2027"
